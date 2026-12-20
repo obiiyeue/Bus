@@ -3078,18 +3078,18 @@ local CONFIG = {
     StripAccents = false,      -- đặt true nếu font không hiện được dấu tiếng Việt
 
     MaxTextLines = 3000,       -- danh sách tối đa 3000 câu; số nhãn hiển thị vẫn được giới hạn
-    MaxOnScreen = 60,          -- số chữ tối đa hiện cùng lúc (1..100). Tự giảm nếu FPS tụt
+    MaxOnScreen = 3000,          -- số chữ tối đa hiện cùng lúc (1..100). Tự giảm nếu FPS tụt
     LifeMin = 1,               -- thời gian xuất hiện mỗi chữ (giây), khóa trong 1..5
     LifeMax = 5,
     BaseTextSize = 34,
     SizeMinMul = 0.7,          -- chữ nhỏ nhất = BaseTextSize * hệ số này
-    SizeMaxMul = 2.0,          -- chữ lớn nhất
+    SizeMaxMul = 5.5,          -- chữ lớn nhất
 
     ParticleCount = 56,        -- hạt/orb/sparkle 2D (tự giảm nếu FPS tụt)
     UseLightingFx = true,      -- Bloom + ColorCorrection + SunRays (chỉ phía client)
 
     -- AN TOÀN THỊ GIÁC: nhịp nhấp nháy luôn bị khóa dưới 3Hz, không có chớp toàn màn hình
-    MaxPulseHz = 2.5,
+    MaxPulseHz = 5,
 
     GuiParentMode = "auto",    -- "auto" (gethui > CoreGui > PlayerGui) | "playergui" | "coregui"
     DisplayOrder = 2147483647, -- cao nhất: UI của game không che được hiệu ứng
